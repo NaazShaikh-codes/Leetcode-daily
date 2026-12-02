@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0135-candy](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0135-candy) |
 | [0136-single-number](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0169-majority-element](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0238-product-of-array-except-self) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0128-longest-consecutive-sequence) |
+| [0169-majority-element](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0217-contains-duplicate) |
@@ -308,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0268-missing-number) |
@@ -416,6 +419,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0169-majority-element) |
 | [0274-h-index](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0274-h-index) |
 | [0347-top-k-frequent-elements](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0347-top-k-frequent-elements) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0884-uncommon-words-from-two-sentences) |
@@ -432,6 +436,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0004-median-of-two-sorted-arrays) |
+| [0169-majority-element](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0191-number-of-1-bits) |
 | [0347-top-k-frequent-elements](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0347-top-k-frequent-elements) |
 ## Floyd's Cycle Finding Algorithm
@@ -594,4 +599,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0292-nim-game) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
