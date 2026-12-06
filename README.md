@@ -603,4 +603,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0169-majority-element) |
+## Database
+|  |
+| ------- |
+| [1693-daily-leads-and-partners](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/1693-daily-leads-and-partners) |
 <!---LeetCode Topics End-->
