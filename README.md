@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0575-distribute-candies](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0575-distribute-candies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0628-maximum-product-of-three-numbers) |
 | [0682-baseball-game](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0682-baseball-game) |
+| [0704-binary-search](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0746-min-cost-climbing-stairs) |
@@ -357,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0349-intersection-of-two-arrays) |
+| [0704-binary-search](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0704-binary-search) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Newton's Method
