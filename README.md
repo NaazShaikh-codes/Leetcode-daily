@@ -617,6 +617,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0610-triangle-judgement](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0610-triangle-judgement) |
 | [0619-biggest-single-number](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0619-biggest-single-number) |
 | [0620-not-boring-movies](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0620-not-boring-movies) |
+| [1045-customers-who-bought-all-products](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/1045-customers-who-bought-all-products) |
 | [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/1050-actors-and-directors-who-cooperated-at-least-three-times) |
 | [1148-article-views-i](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/1148-article-views-i) |
 | [1251-average-selling-price](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/1251-average-selling-price) |
