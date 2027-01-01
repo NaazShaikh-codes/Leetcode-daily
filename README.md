@@ -624,6 +624,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0550-game-play-analysis-iv](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0550-game-play-analysis-iv) |
 | [0584-find-customer-referee](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0595-big-countries) |
+| [0596-classes-with-at-least-5-students](https://github.com/NaazShaikh-codes/Leetcode-daily/tree/main/0596-classes-with-at-least-5-students/) | Easy |
 | [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/NaazShaikh-codes/Leetcode-daily/tree/main/0602-friend-requests-ii-who-has-the-most-friends/) | Medium |
 | [0610-triangle-judgement](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0610-triangle-judgement) |
 | [0619-biggest-single-number](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0619-biggest-single-number) |
