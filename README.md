@@ -620,6 +620,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0175-combine-two-tables](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0175-combine-two-tables) |
+| [0176-second-highest-salary](https://github.com/NaazShaikh-codes/Leetcode-daily/tree/main/0176-second-highest-salary/) | Medium |
 | [0511-game-play-analysis-i](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0511-game-play-analysis-i) |
 | [0550-game-play-analysis-iv](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0550-game-play-analysis-iv) |
 | [0584-find-customer-referee](https://github.com/naazzzhehe88-glitch/Leetcode-daily/tree/master/0584-find-customer-referee) |
